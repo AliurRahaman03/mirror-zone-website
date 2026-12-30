@@ -4,8 +4,8 @@ import { useEffect, useRef } from 'react';
 import { createPortal } from 'react-dom';
 import Link from 'next/link';
 import { MessageCircle, X } from 'lucide-react';
+import { BrandMark } from '@/components/layout/BrandMark';
 import { LanguageToggle } from '@/components/layout/LanguageToggle';
-import { ButtonLink } from '@/components/ui/Button';
 import { useLanguage } from '@/lib/i18n/LanguageContext';
 import { buildWhatsAppUrl } from '@/lib/whatsapp';
 
@@ -27,6 +27,7 @@ export function MobileNavDrawer({
 }) {
   const { t } = useLanguage();
   const closeButtonRef = useRef<HTMLButtonElement | null>(null);
+  const panelRef = useRef<HTMLDivElement | null>(null);
 
   useEffect(() => {
     if (!isOpen) {
@@ -40,6 +41,22 @@ export function MobileNavDrawer({
     const handleKeyDown = (event: KeyboardEvent) => {
       if (event.key === 'Escape') {
         onClose();
+        return;
+      }
+      if (event.key === 'Tab' && panelRef.current) {
+        const focusables = panelRef.current.querySelectorAll<HTMLElement>(
+          'a[href], button:not([disabled]), [tabindex]:not([tabindex="-1"])',
+        );
+        const first = focusables[0];
+        const last = focusables[focusables.length - 1];
+        if (!first || !last) return;
+        if (event.shiftKey && document.activeElement === first) {
+          event.preventDefault();
+          last.focus();
+        } else if (!event.shiftKey && document.activeElement === last) {
+          event.preventDefault();
+          first.focus();
+        }
       }
     };
 
@@ -62,27 +79,28 @@ export function MobileNavDrawer({
       aria-label={t.a11y.mobileNav}
     >
       <div
-        className="fixed inset-0 bg-mz-navy/45 backdrop-blur-[1px]"
+        className="fixed inset-0 bg-[#172B42]/45 backdrop-blur-[1px]"
         onClick={onClose}
         aria-hidden="true"
       />
-      <div className="fixed inset-y-0 end-0 flex h-[100dvh] w-full max-w-xs flex-col border-s border-mz-taupe bg-mz-ivory p-6 shadow-xl">
-        <div className="flex items-center justify-between border-b border-mz-taupe pb-4">
-          <span className="font-display text-xl font-medium tracking-wide text-mz-navy">
-            Mirror Zone
-          </span>
+      <div
+        ref={panelRef}
+        className="fixed inset-y-0 end-0 flex h-[100dvh] w-full max-w-xs flex-col border-s border-[#D8D0C5] bg-[#F8F6F1] p-6 shadow-xl"
+      >
+        <div className="flex items-center justify-between border-b border-[#A58C70]/35 pb-4">
+          <BrandMark />
           <button
             ref={closeButtonRef}
             type="button"
             onClick={onClose}
             aria-label={t.a11y.closeMenu}
-            className="inline-flex h-9 w-9 items-center justify-center rounded-sm border border-mz-taupe text-mz-navy transition-colors hover:border-mz-bronze hover:bg-mz-beige/50"
+            className="inline-flex h-9 w-9 items-center justify-center rounded-full border border-[#D8D0C5] bg-[#FFFFFF] text-[#172B42] transition-colors hover:border-[#A58C70] hover:bg-[#E9DFD0]/50"
           >
             <X className="h-4 w-4" aria-hidden="true" />
           </button>
         </div>
 
-        <nav className="mt-6 flex flex-col gap-1" aria-label={t.a11y.mobileNav}>
+        <nav className="mt-6 flex flex-col" aria-label={t.a11y.mobileNav}>
           {navItems.map((item) => {
             const active =
               item.href === '/'
@@ -94,34 +112,43 @@ export function MobileNavDrawer({
                 href={item.href}
                 onClick={onClose}
                 aria-current={active ? 'page' : undefined}
-                className={`rounded-sm px-3 py-3 text-start text-base transition-colors ${
+                className={`flex items-center justify-between border-b border-[#D8D0C5]/60 px-2 py-3.5 text-start text-base transition-colors ${
                   active
-                    ? 'bg-mz-beige/65 font-medium text-mz-navy'
-                    : 'text-mz-charcoal hover:bg-mz-beige/40 hover:text-mz-navy'
+                    ? 'font-medium text-[#172B42]'
+                    : 'text-[#292724] hover:text-[#172B42]'
                 }`}
               >
-                {item.label}
+                <span>{item.label}</span>
+                {active ? (
+                  <span
+                    className="h-1.5 w-1.5 shrink-0 rounded-full bg-[#A58C70]"
+                    aria-hidden="true"
+                  />
+                ) : null}
               </Link>
             );
           })}
         </nav>
 
-        <div className="mt-auto flex flex-col gap-3 border-t border-mz-taupe pt-5">
-          <div className="flex items-center justify-between">
-            <span className="text-xs text-mz-charcoal/70">EN / AR</span>
-            <LanguageToggle />
+        <div className="mt-auto flex flex-col gap-4 border-t border-[#A58C70]/35 pt-5">
+          <div className="flex items-center justify-between px-1">
+            <span className="text-xs tracking-wider text-[#292724]/65 uppercase">
+              Language
+            </span>
+            <div className="rounded-full border border-[#D8D0C5] bg-[#FFFFFF]/80 px-3 py-1.5">
+              <LanguageToggle />
+            </div>
           </div>
-          <ButtonLink
+          <a
             href={buildWhatsAppUrl({})}
-            external
-            variant="primary"
-            size="md"
-            className="w-full"
+            target="_blank"
+            rel="noopener noreferrer"
             onClick={onClose}
+            className="inline-flex w-full items-center justify-center gap-2 rounded-full bg-[#172B42] px-5 py-3 text-sm font-medium text-[#FFFFFF] transition-colors hover:bg-[#243D59]"
           >
             <MessageCircle className="h-4 w-4" aria-hidden="true" />
             <span>{t.nav.whatsappCta}</span>
-          </ButtonLink>
+          </a>
         </div>
       </div>
     </div>,

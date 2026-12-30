@@ -138,10 +138,10 @@ export function HeroSplit() {
       <div
         onTouchStart={handleTouchStart}
         onTouchEnd={handleTouchEnd}
-        className="relative mx-auto grid min-h-[calc(100svh-73px)] max-w-[1440px] grid-cols-1 overflow-hidden lg:h-[calc(100svh-73px)] lg:min-h-[500px] lg:max-h-[680px] lg:grid-cols-[44fr_56fr]"
+        className="relative mx-auto grid min-h-[100svh] max-w-[1440px] grid-cols-1 overflow-hidden lg:h-[100svh] lg:min-h-[573px] lg:max-h-[753px] lg:grid-cols-[44fr_56fr]"
       >
         {/* Foreground text column (transparent over full-bleed slides on mobile; solid #E9DFD0 on desktop) */}
-        <div className="relative z-20 flex flex-col justify-center bg-transparent px-6 pt-10 pb-14 text-start sm:px-8 lg:bg-[#E9DFD0] lg:px-12 lg:py-8 xl:px-16 xl:py-10">
+        <div className="relative z-20 flex flex-col justify-center bg-transparent px-6 pt-[92px] pb-14 text-start sm:px-8 lg:bg-[#E9DFD0] lg:px-12 lg:pt-[88px] lg:pb-8 xl:px-16 xl:pt-[88px] xl:pb-10">
           <p className="text-[11px] font-medium tracking-[0.2em] text-mz-bronze uppercase">
             {t.home.heroEyebrow}
           </p>
@@ -215,6 +215,12 @@ export function HeroSplit() {
           <div
             aria-hidden="true"
             className="pointer-events-none absolute inset-0 z-10 bg-gradient-to-b from-[#E9DFD0]/92 via-[#E9DFD0]/75 to-[#E9DFD0]/25 lg:hidden"
+          />
+
+          {/* Top-only subtle Soft Ivory scrim so transparent header links stay readable across all 3 slides */}
+          <div
+            aria-hidden="true"
+            className="pointer-events-none absolute inset-x-0 top-0 z-10 h-28 bg-gradient-to-b from-[#F8F6F1]/75 via-[#F8F6F1]/35 to-transparent"
           />
 
           {/* Desktop-only architectural caption tag + bottom controls */}

@@ -23,6 +23,8 @@ export interface TranslationDictionary {
     contact: string;
     whatsappCta: string;
     toggleLabel: string;
+    langEn: string;
+    langAr: string;
   };
   footer: {
     description: string;

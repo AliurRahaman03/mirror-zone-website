@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import { cookies } from 'next/headers';
 import { Cormorant_Garamond, Inter, Noto_Sans_Arabic } from 'next/font/google';
+import { MainContent } from '@/components/layout/MainContent';
 import { SiteFooter } from '@/components/layout/SiteFooter';
 import { SiteHeader } from '@/components/layout/SiteHeader';
 import { SkipLink } from '@/components/layout/SkipLink';
@@ -86,9 +87,7 @@ export default async function RootLayout({
         <LanguageProvider initialLocale={initialLocale}>
           <SkipLink />
           <SiteHeader />
-          <main id="main-content" className="flex-1">
-            {children}
-          </main>
+          <MainContent>{children}</MainContent>
           <SiteFooter />
         </LanguageProvider>
       </body>

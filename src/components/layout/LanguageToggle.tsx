@@ -1,22 +1,44 @@
 'use client';
 
-import { Globe } from 'lucide-react';
 import { useLanguage } from '@/lib/i18n/LanguageContext';
 
 export function LanguageToggle({ className = '' }: { className?: string }) {
-  const { locale, t, toggleLocale } = useLanguage();
-  const ariaLabel =
-    locale === 'en' ? t.a11y.switchToArabic : t.a11y.switchToEnglish;
+  const { locale, t, setLocale } = useLanguage();
+  const isEn = locale === 'en';
 
   return (
-    <button
-      type="button"
-      onClick={toggleLocale}
-      aria-label={ariaLabel}
-      className={`inline-flex items-center gap-1.5 rounded-sm border border-mz-taupe bg-transparent px-3 py-1.5 text-xs font-medium tracking-wider text-mz-navy transition-colors duration-150 hover:border-mz-bronze hover:bg-mz-beige/50 ${className}`.trim()}
+    <div
+      role="group"
+      aria-label={isEn ? t.a11y.switchToArabic : t.a11y.switchToEnglish}
+      className={`inline-flex items-center gap-1.5 sm:gap-2 ${className}`.trim()}
     >
-      <Globe className="h-3.5 w-3.5 shrink-0 text-mz-bronze" aria-hidden="true" />
-      <span lang={locale === 'en' ? 'ar' : 'en'}>{t.nav.toggleLabel}</span>
-    </button>
+      <button
+        type="button"
+        onClick={() => setLocale('en')}
+        aria-pressed={isEn}
+        lang="en"
+        className={`cursor-pointer text-xs tracking-wider transition-colors duration-150 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#172B42] ${
+          isEn
+            ? 'font-medium text-[#172B42]'
+            : 'font-normal text-[#292724]/60 hover:text-[#172B42]'
+        }`}
+      >
+        {t.nav.langEn}
+      </button>
+      <span className="h-3.5 w-px bg-[#D8D0C5]" aria-hidden="true" />
+      <button
+        type="button"
+        onClick={() => setLocale('ar')}
+        aria-pressed={!isEn}
+        lang="ar"
+        className={`cursor-pointer text-xs transition-colors duration-150 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#172B42] ${
+          !isEn
+            ? 'font-medium text-[#172B42]'
+            : 'font-normal text-[#292724]/60 hover:text-[#172B42]'
+        }`}
+      >
+        {t.nav.langAr}
+      </button>
+    </div>
   );
 }

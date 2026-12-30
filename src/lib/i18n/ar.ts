@@ -26,6 +26,8 @@ export const ar: TranslationDictionary = {
     contact: 'تواصل معنا',
     whatsappCta: 'واتساب',
     toggleLabel: 'EN',
+    langEn: 'EN',
+    langAr: 'العربية',
   },
   footer: {
     description:

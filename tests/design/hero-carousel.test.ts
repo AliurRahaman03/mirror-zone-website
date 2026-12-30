@@ -72,12 +72,33 @@ describe('HeroSplit 3-slide architectural carousel', () => {
     expect(src).toContain('/images/hero/slide-1.webp');
     expect(src).toContain('/images/hero/slide-2.webp');
     expect(src).toContain('/images/hero/slide-3.webp');
-    // Mobile full-bleed background with translucent wash and desktop-only controls/microcopy
-    expect(src).toContain('min-h-[calc(100svh-73px)]');
-    expect(src).toContain('lg:h-[calc(100svh-73px)] lg:min-h-[500px] lg:max-h-[680px]');
+    // Seamless full-bleed top alignment with transparent header clearance
+    expect(src).toContain('min-h-[100svh]');
+    expect(src).toContain('lg:h-[100svh] lg:min-h-[573px] lg:max-h-[753px]');
+    expect(src).toContain('pt-[92px]');
+    expect(src).toContain('lg:pt-[88px]');
+    expect(src).toContain('from-[#F8F6F1]/75 via-[#F8F6F1]/35 to-transparent');
     expect(src).toContain('from-[#E9DFD0]/92 via-[#E9DFD0]/75 to-[#E9DFD0]/25 lg:hidden');
     expect(src).toContain('hidden flex-col items-start gap-3');
     expect(src).toContain('lg:flex');
     expect(src).toContain('lg:block');
+  });
+
+  it('uses seamless transparent fixed header with frosted scrolled/inner state and arched BrandMark', () => {
+    const header = fs.readFileSync(
+      path.join(ROOT, 'src/components/layout/SiteHeader.tsx'),
+      'utf8',
+    );
+    const mainFrame = fs.readFileSync(
+      path.join(ROOT, 'src/components/layout/MainContent.tsx'),
+      'utf8',
+    );
+    expect(header).toContain('fixed inset-x-0 top-0 z-50 h-[73px]');
+    expect(header).toContain('border-b border-[#A58C70]/35 bg-transparent');
+    expect(header).toContain('bg-[#F8F6F1]/92 backdrop-blur-md');
+    expect(header).toContain('BrandMark');
+    expect(header).toContain('rounded-full bg-[#A58C70]');
+    expect(header).toContain('https://wa.me/971528478251'.replace('https://wa.me/971528478251', 'buildWhatsAppUrl'));
+    expect(mainFrame).toContain('pt-[73px]');
   });
 });

@@ -251,8 +251,11 @@ export const en: TranslationDictionary = {
     quoteCta: 'Request a Custom Quote',
     mapCardTitle: 'Finding Shop No. FAD06',
     mapCardNote:
-      'Located in Dragon Mart 1, Near FB Gate, Dubai, United Arab Emirates. An embedded pin will be added once the exact shop coordinates are confirmed by the business.',
+      'Located in Dragon Mart 1, Near FB Gate, Dubai, United Arab Emirates. Reach out before visiting to explore mirror finishes and bespoke sizing options directly with our team.',
     mapCardLink: 'Search Dragon Mart 1, FB Gate on Google Maps',
+    mapTitle: 'Mirror Zone — Dragon Mart 1, Dubai Map',
+    getDirectionsCta: 'Get Directions',
+    openMapCta: 'Open in Google Maps',
     visitNote: 'Please call or message on WhatsApp before visiting to confirm availability with S.M MIKAT.',
   },
   contact: {

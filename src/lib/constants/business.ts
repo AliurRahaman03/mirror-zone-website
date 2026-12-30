@@ -15,5 +15,7 @@ export const BUSINESS_INFO = {
   locationLine2: 'Dubai, United Arab Emirates',
   fullAddress: 'Shop No. FAD06, Dragon Mart 1, Near FB Gate, Dubai, United Arab Emirates',
   directionsSearchUrl:
-    'https://www.google.com/maps/search/?api=1&query=Dragon+Mart+1+FB+Gate+Dubai',
+    'https://www.google.com/maps/search/?api=1&query=Dragon+Mart+1+FB+Gate+Dubai+UAE',
+  mapEmbedUrl:
+    'https://maps.google.com/maps?q=Dragon%20Mart%201%2C%20Dubai%2C%20United%20Arab%20Emirates&t=&z=16&ie=UTF8&iwloc=&output=embed',
 } as const;

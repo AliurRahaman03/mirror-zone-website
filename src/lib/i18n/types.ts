@@ -230,6 +230,9 @@ export interface TranslationDictionary {
     mapCardTitle: string;
     mapCardNote: string;
     mapCardLink: string;
+    mapTitle: string;
+    getDirectionsCta: string;
+    openMapCta: string;
     visitNote: string;
   };
   contact: {

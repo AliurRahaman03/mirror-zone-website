@@ -72,5 +72,12 @@ describe('HeroSplit 3-slide architectural carousel', () => {
     expect(src).toContain('/images/hero/slide-1.webp');
     expect(src).toContain('/images/hero/slide-2.webp');
     expect(src).toContain('/images/hero/slide-3.webp');
+    // Mobile full-bleed background with translucent wash and desktop-only controls/microcopy
+    expect(src).toContain('min-h-[calc(100svh-73px)]');
+    expect(src).toContain('lg:h-[calc(100svh-73px)] lg:min-h-[500px] lg:max-h-[680px]');
+    expect(src).toContain('from-[#E9DFD0]/92 via-[#E9DFD0]/75 to-[#E9DFD0]/25 lg:hidden');
+    expect(src).toContain('hidden flex-col items-start gap-3');
+    expect(src).toContain('lg:flex');
+    expect(src).toContain('lg:block');
   });
 });

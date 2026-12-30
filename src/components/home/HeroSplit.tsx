@@ -21,7 +21,7 @@ export function HeroSplit() {
   const [isPaused, setIsPaused] = useState(false);
   const [isFocused, setIsFocused] = useState(false);
   const [prefersReducedMotion, setPrefersReducedMotion] = useState(false);
-  const touchStartXRef = useRef<number | null>(null);
+  const touchStartRef = useRef<{ x: number; y: number } | null>(null);
 
   const slides: readonly HeroSlide[] = useMemo(
     () => [
@@ -105,19 +105,20 @@ export function HeroSplit() {
   const handleTouchStart = (event: React.TouchEvent<HTMLDivElement>) => {
     const touch = event.touches[0];
     if (touch) {
-      touchStartXRef.current = touch.clientX;
+      touchStartRef.current = { x: touch.clientX, y: touch.clientY };
     }
   };
 
   const handleTouchEnd = (event: React.TouchEvent<HTMLDivElement>) => {
-    const startX = touchStartXRef.current;
-    touchStartXRef.current = null;
+    const start = touchStartRef.current;
+    touchStartRef.current = null;
     const touch = event.changedTouches[0];
-    if (startX === null || !touch) {
+    if (!start || !touch) {
       return;
     }
-    const deltaX = touch.clientX - startX;
-    if (Math.abs(deltaX) < SWIPE_THRESHOLD_PX) {
+    const deltaX = touch.clientX - start.x;
+    const deltaY = touch.clientY - start.y;
+    if (Math.abs(deltaX) < SWIPE_THRESHOLD_PX || Math.abs(deltaX) <= Math.abs(deltaY)) {
       return;
     }
     const swipedTowardNext = dir === 'rtl' ? deltaX > 0 : deltaX < 0;
@@ -134,8 +135,13 @@ export function HeroSplit() {
 
   return (
     <section className="border-b border-mz-taupe bg-mz-beige">
-      <div className="mx-auto grid max-w-[1440px] grid-cols-1 lg:h-[calc(100svh-73px)] lg:min-h-[500px] lg:max-h-[680px] lg:grid-cols-[44fr_56fr]">
-        <div className="flex flex-col justify-center px-5 py-10 text-start sm:px-8 sm:py-12 lg:px-12 lg:py-8 xl:px-16 xl:py-10">
+      <div
+        onTouchStart={handleTouchStart}
+        onTouchEnd={handleTouchEnd}
+        className="relative mx-auto grid min-h-[calc(100svh-73px)] max-w-[1440px] grid-cols-1 overflow-hidden lg:h-[calc(100svh-73px)] lg:min-h-[500px] lg:max-h-[680px] lg:grid-cols-[44fr_56fr]"
+      >
+        {/* Foreground text column (transparent over full-bleed slides on mobile; solid #E9DFD0 on desktop) */}
+        <div className="relative z-20 flex flex-col justify-center bg-transparent px-6 pt-10 pb-14 text-start sm:px-8 lg:bg-[#E9DFD0] lg:px-12 lg:py-8 xl:px-16 xl:py-10">
           <p className="text-[11px] font-medium tracking-[0.2em] text-mz-bronze uppercase">
             {t.home.heroEyebrow}
           </p>
@@ -152,15 +158,21 @@ export function HeroSplit() {
             <ButtonLink href="/collections" variant="primary" size="md">
               {t.home.heroPrimaryCta}
             </ButtonLink>
-            <ButtonLink href="/quote" variant="secondary" size="md">
+            <ButtonLink
+              href="/quote"
+              variant="secondary"
+              size="md"
+              className="!bg-[#F8F6F1]/75 backdrop-blur-xs hover:!bg-mz-navy lg:!bg-transparent lg:hover:!bg-mz-navy"
+            >
               {t.home.heroSecondaryCta}
             </ButtonLink>
           </div>
-          <p className="mt-5 text-[11px] font-medium tracking-[0.16em] text-mz-charcoal/65 uppercase lg:mt-6">
+          <p className="mt-5 hidden text-[11px] font-medium tracking-[0.16em] text-mz-charcoal/65 uppercase lg:mt-6 lg:block">
             {t.home.heroMicrocopy}
           </p>
         </div>
 
+        {/* Full-bleed background carousel on mobile (< lg); right/start-opposite split column on desktop (lg+) */}
         <div
           role="region"
           aria-roledescription="carousel"
@@ -175,9 +187,7 @@ export function HeroSplit() {
               setIsFocused(false);
             }
           }}
-          onTouchStart={handleTouchStart}
-          onTouchEnd={handleTouchEnd}
-          className="relative h-[360px] w-full overflow-hidden border-t border-mz-taupe/70 bg-mz-ivory focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-mz-navy sm:h-[440px] lg:h-full lg:min-h-0 lg:border-s lg:border-t-0"
+          className="absolute inset-0 z-0 overflow-hidden bg-mz-ivory focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-mz-navy lg:relative lg:inset-auto lg:h-full lg:min-h-0 lg:border-s lg:border-mz-taupe/70"
         >
           {slides.map((slide, index) => {
             const isActive = index === activeIndex;
@@ -186,7 +196,7 @@ export function HeroSplit() {
                 key={slide.src}
                 aria-hidden={!isActive}
                 className={`absolute inset-0 transition-opacity duration-700 ease-out motion-reduce:transition-none ${
-                  isActive ? 'z-10 opacity-100' : 'z-0 opacity-0 pointer-events-none'
+                  isActive ? 'z-[2] opacity-100' : 'z-[1] opacity-0 pointer-events-none'
                 }`}
               >
                 <Image
@@ -201,8 +211,14 @@ export function HeroSplit() {
             );
           })}
 
-          {/* Minimal architectural caption tag + bottom controls */}
-          <div className="absolute inset-x-0 bottom-0 z-20 flex flex-col items-start gap-3 bg-gradient-to-t from-mz-navy/45 via-mz-navy/15 to-transparent px-4 pt-12 pb-4 sm:px-6 sm:pb-6">
+          {/* Mobile-only translucent Warm Beige wash for sharp WCAG-AA contrast across all 3 slides */}
+          <div
+            aria-hidden="true"
+            className="pointer-events-none absolute inset-0 z-10 bg-gradient-to-b from-[#E9DFD0]/92 via-[#E9DFD0]/75 to-[#E9DFD0]/25 lg:hidden"
+          />
+
+          {/* Desktop-only architectural caption tag + bottom controls */}
+          <div className="absolute inset-x-0 bottom-0 z-20 hidden flex-col items-start gap-3 bg-gradient-to-t from-mz-navy/45 via-mz-navy/15 to-transparent px-4 pt-12 pb-4 sm:px-6 sm:pb-6 lg:flex">
             {activeSlide ? (
               <p
                 data-testid="hero-slide-caption"

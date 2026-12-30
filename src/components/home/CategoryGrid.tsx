@@ -1,5 +1,6 @@
 'use client';
 
+import { useState } from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
 import { ArrowUpRight } from 'lucide-react';
@@ -12,7 +13,9 @@ export function CategoryGrid({
   availableImages: readonly string[];
 }) {
   const { t } = useLanguage();
-  const hasImage = (path: string) => availableImages.includes(path);
+  const [failedImages, setFailedImages] = useState<Record<string, boolean>>({});
+  const shouldRenderImage = (path: string) =>
+    availableImages.includes(path) && !failedImages[path];
 
   const categories = [
     { key: 'Wavy', label: t.footer.catWavy, image: '/images/categories/cat-wavy.jpg' },
@@ -40,7 +43,7 @@ export function CategoryGrid({
             className="group flex flex-col overflow-hidden rounded-sm border border-mz-taupe bg-mz-white transition-colors duration-200 hover:border-mz-bronze"
           >
             <div className="relative aspect-[4/5] w-full overflow-hidden bg-mz-beige/65">
-              {hasImage(cat.image) ? (
+              {shouldRenderImage(cat.image) ? (
                 <Image
                   src={cat.image}
                   alt={cat.label}
@@ -48,6 +51,9 @@ export function CategoryGrid({
                   loading="lazy"
                   sizes="(max-width: 640px) 50vw, (max-width: 1024px) 50vw, 25vw"
                   className="object-cover transition-transform duration-500 group-hover:scale-[1.03]"
+                  onError={() =>
+                    setFailedImages((prev) => ({ ...prev, [cat.image]: true }))
+                  }
                 />
               ) : (
                 <div className="flex h-full w-full items-center justify-center p-6">
@@ -60,7 +66,7 @@ export function CategoryGrid({
                 {cat.label}
               </span>
               <ArrowUpRight
-                className="h-4 w-4 shrink-0 text-mz-bronze transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
+                className="h-4 w-4 shrink-0 text-mz-bronze transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 rtl:-scale-x-100"
                 aria-hidden="true"
               />
             </div>

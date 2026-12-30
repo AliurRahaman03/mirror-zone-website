@@ -1,5 +1,6 @@
 'use client';
 
+import { useState } from 'react';
 import Image from 'next/image';
 import { MapPin, Phone } from 'lucide-react';
 import { ButtonLink } from '@/components/ui/Button';
@@ -8,19 +9,24 @@ import { useLanguage } from '@/lib/i18n/LanguageContext';
 
 export function ShowroomPreview({ hasShowroomImage }: { hasShowroomImage: boolean }) {
   const { t } = useLanguage();
+  const [imageError, setImageError] = useState(false);
+  const imageSrc = hasShowroomImage
+    ? '/images/showroom/showroom-interior.jpg'
+    : '/images/hero/slide-3.webp';
 
   return (
     <section className="border-t border-mz-taupe bg-mz-white">
       <div className="mx-auto grid max-w-7xl grid-cols-1 items-center gap-10 px-4 py-16 sm:px-6 lg:grid-cols-12 lg:px-8 lg:py-24">
         <div className="relative aspect-[4/3] w-full overflow-hidden rounded-sm border border-mz-taupe bg-mz-beige/55 lg:col-span-6">
-          {hasShowroomImage ? (
+          {!imageError ? (
             <Image
-              src="/images/showroom/showroom-interior.jpg"
+              src={imageSrc}
               alt={t.home.showroomImageAlt}
               fill
               loading="lazy"
               sizes="(max-width: 1024px) 100vw, 50vw"
               className="object-cover"
+              onError={() => setImageError(true)}
             />
           ) : (
             <div className="flex h-full w-full flex-col items-center justify-center gap-3 p-8 text-center">

@@ -1,5 +1,6 @@
 'use client';
 
+import { useState } from 'react';
 import Image from 'next/image';
 import { Maximize2, Sparkles } from 'lucide-react';
 import { Badge } from '@/components/ui/Badge';
@@ -15,6 +16,7 @@ export interface ProductCardProps {
 
 export function ProductCard({ product, onViewDetails }: ProductCardProps) {
   const { locale, t } = useLanguage();
+  const [imageError, setImageError] = useState(false);
 
   const displayName =
     locale === 'ar' && product.nameAr ? product.nameAr : product.name;
@@ -39,7 +41,7 @@ export function ProductCard({ product, onViewDetails }: ProductCardProps) {
   return (
     <article className="group flex h-full flex-col overflow-hidden rounded-sm border border-mz-taupe bg-mz-white transition-colors duration-200 hover:border-mz-bronze">
       <div className="relative aspect-[4/5] w-full overflow-hidden bg-mz-beige/60">
-        {product.imageUrl ? (
+        {product.imageUrl && !imageError ? (
           <Image
             src={product.imageUrl}
             alt={displayName}
@@ -47,6 +49,7 @@ export function ProductCard({ product, onViewDetails }: ProductCardProps) {
             loading="lazy"
             sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
             className="object-cover transition-transform duration-500 group-hover:scale-[1.03]"
+            onError={() => setImageError(true)}
           />
         ) : (
           <div className="flex h-full w-full flex-col items-center justify-center gap-3 p-6 text-center">

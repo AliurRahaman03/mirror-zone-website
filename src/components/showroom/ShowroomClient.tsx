@@ -102,7 +102,7 @@ export function ShowroomClient({ hasShowroomImage }: { hasShowroomImage: boolean
               src={
                 hasShowroomImage
                   ? '/images/showroom/showroom-interior.jpg'
-                  : '/images/hero/hero-mirror.jpg'
+                  : '/images/hero/slide-3.webp'
               }
               alt={t.home.showroomImageAlt}
               fill

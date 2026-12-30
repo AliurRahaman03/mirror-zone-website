@@ -21,7 +21,7 @@ export const CATALOGUE_PRODUCTS: readonly PublicProduct[] = [
       'LED mirror available in the listed standard size or by custom quotation request.',
     descriptionAr:
       'مرآة LED متوفرة بالمقاس القياسي المذكور أو عبر طلب عرض مخصص.',
-    imageUrl: null,
+    imageUrl: '/images/categories/cat-backlit.jpg',
     availableSizes: ['90 × 180'],
     availableSizesUnit: null,
     availableColours: [],
@@ -72,7 +72,7 @@ export const CATALOGUE_PRODUCTS: readonly PublicProduct[] = [
       'Round and oval mirror collection offered in listed standard sizes and Black, White, or Gold finishes. Custom sizes can be requested.',
     descriptionAr:
       'مجموعة مرايا دائرية وبيضاوية متوفرة بالمقاسات القياسية المذكورة وبألوان الأسود والأبيض والذهبي. يمكن طلب مقاسات مخصصة.',
-    imageUrl: null,
+    imageUrl: '/images/categories/cat-round.jpg',
     availableSizes: [
       '40 × 40',
       '50 × 50',
@@ -102,7 +102,7 @@ export const CATALOGUE_PRODUCTS: readonly PublicProduct[] = [
       'Rectangular and arched mirror collection offered in listed standard sizes and Black, White, or Gold finishes. Custom sizes can be requested.',
     descriptionAr:
       'مجموعة مرايا مستطيلة ومقوسة متوفرة بالمقاسات القياسية المذكورة وبألوان الأسود والأبيض والذهبي. يمكن طلب مقاسات مخصصة.',
-    imageUrl: null,
+    imageUrl: '/images/categories/cat-decorative.jpg',
     availableSizes: ['50 × 70', '60 × 80', '70 × 90'],
     availableSizesUnit: null,
     availableColours: ['Black', 'White', 'Gold'],

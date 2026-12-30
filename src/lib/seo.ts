@@ -61,7 +61,7 @@ export function buildPageMetadata({
       alternateLocale: ['ar_AE'],
       images: [
         {
-          url: `${baseUrl}/images/hero/hero-mirror.jpg`,
+          url: `${baseUrl}/images/hero/slide-1.webp`,
           alt: 'Mirror Zone — Custom-made mirrors in Dragon Mart 1, Dubai',
         },
       ],
@@ -70,7 +70,7 @@ export function buildPageMetadata({
       card: 'summary_large_image',
       title,
       description,
-      images: [`${baseUrl}/images/hero/hero-mirror.jpg`],
+      images: [`${baseUrl}/images/hero/slide-1.webp`],
     },
   };
 }
@@ -89,7 +89,7 @@ export function buildLocalBusinessJsonLd() {
       'Custom-made decorative, wavy, round, oval, LED, backlit, window-style, framed, frameless, bathroom, salon, and commercial mirrors in Dragon Mart 1, Dubai, UAE.',
     url: `${baseUrl}/`,
     telephone: '+971528478251',
-    image: `${baseUrl}/images/hero/hero-mirror.jpg`,
+    image: `${baseUrl}/images/hero/slide-1.webp`,
     address: {
       '@type': 'PostalAddress',
       streetAddress: 'Shop No. FAD06, Dragon Mart 1, Near FB Gate',

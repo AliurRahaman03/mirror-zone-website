@@ -25,6 +25,8 @@ export const ar: TranslationDictionary = {
     showroom: 'المعرض',
     contact: 'تواصل معنا',
     whatsappCta: 'واتساب',
+    callShowroom: 'اتصل بالمعرض',
+    drawerLocation: 'سوق التنين 1 · محل رقم FAD06 · دبي',
     toggleLabel: 'EN',
     langEn: 'EN',
     langAr: 'العربية',

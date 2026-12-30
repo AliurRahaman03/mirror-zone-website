@@ -22,6 +22,8 @@ export interface TranslationDictionary {
     showroom: string;
     contact: string;
     whatsappCta: string;
+    callShowroom: string;
+    drawerLocation: string;
     toggleLabel: string;
     langEn: string;
     langAr: string;

@@ -1,6 +1,8 @@
 export function BrandMark({ className = '' }: { className?: string }) {
   return (
-    <span className={`inline-flex shrink-0 items-center gap-1.5 text-[#172B42] sm:gap-2.5 ${className}`.trim()}>
+    <span
+      className={`inline-flex shrink-0 items-center gap-1.5 text-[#F8F6F1] sm:gap-2.5 ${className}`.trim()}
+    >
       <svg
         width="26"
         height="32"
@@ -25,7 +27,7 @@ export function BrandMark({ className = '' }: { className?: string }) {
           x="13"
           y="20.5"
           textAnchor="middle"
-          fill="#172B42"
+          fill="#F8F6F1"
           fontSize="7.5"
           fontWeight="500"
           letterSpacing="0.8"
@@ -34,7 +36,7 @@ export function BrandMark({ className = '' }: { className?: string }) {
           MZ
         </text>
       </svg>
-      <span className="font-display text-lg font-medium tracking-[0.04em] whitespace-nowrap sm:text-[22px] sm:tracking-[0.06em]">
+      <span className="font-display text-lg font-medium tracking-[0.04em] text-[#F8F6F1] whitespace-nowrap sm:text-[22px] sm:tracking-[0.06em]">
         Mirror Zone
       </span>
     </span>

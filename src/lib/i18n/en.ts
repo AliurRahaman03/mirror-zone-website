@@ -25,6 +25,8 @@ export const en: TranslationDictionary = {
     showroom: 'Showroom',
     contact: 'Contact',
     whatsappCta: 'WhatsApp',
+    callShowroom: 'Call Showroom',
+    drawerLocation: 'DRAGON MART 1 · SHOP NO. FAD06 · DUBAI',
     toggleLabel: 'AR',
     langEn: 'EN',
     langAr: 'العربية',

@@ -7,12 +7,9 @@ import { ButtonLink } from '@/components/ui/Button';
 import { BUSINESS_INFO } from '@/lib/constants/business';
 import { useLanguage } from '@/lib/i18n/LanguageContext';
 
-export function ShowroomPreview({ hasShowroomImage }: { hasShowroomImage: boolean }) {
+export function ShowroomPreview() {
   const { t } = useLanguage();
   const [imageError, setImageError] = useState(false);
-  const imageSrc = hasShowroomImage
-    ? '/images/showroom/showroom-interior.jpg'
-    : '/images/hero/slide-3.webp';
 
   return (
     <section className="border-t border-mz-taupe bg-mz-white">
@@ -20,12 +17,12 @@ export function ShowroomPreview({ hasShowroomImage }: { hasShowroomImage: boolea
         <div className="relative aspect-[4/3] w-full overflow-hidden rounded-sm border border-mz-taupe bg-mz-beige/55 lg:col-span-6">
           {!imageError ? (
             <Image
-              src={imageSrc}
+              src="/images/showroom/dragon-mart.jpg"
               alt={t.home.showroomImageAlt}
               fill
               loading="lazy"
               sizes="(max-width: 1024px) 100vw, 50vw"
-              className="object-cover"
+              className="object-cover object-center"
               onError={() => setImageError(true)}
             />
           ) : (

@@ -8,7 +8,7 @@ import { BUSINESS_INFO } from '@/lib/constants/business';
 import { useLanguage } from '@/lib/i18n/LanguageContext';
 import { buildWhatsAppUrl } from '@/lib/whatsapp';
 
-export function ShowroomClient({ hasShowroomImage }: { hasShowroomImage: boolean }) {
+export function ShowroomClient() {
   const { t } = useLanguage();
 
   return (
@@ -130,19 +130,16 @@ export function ShowroomClient({ hasShowroomImage }: { hasShowroomImage: boolean
         </div>
       </div>
 
-      {/* Showroom preview image repurposed cleanly below the fold (zero duplicate map) */}
+      {/* Dragon Mart 1 exterior photo below the fold (zero duplicate map) */}
       <div className="mt-12 grid grid-cols-1 items-center gap-8 border border-[#D8D0C5] bg-mz-ivory p-6 sm:p-8 lg:grid-cols-12">
         <div className="relative aspect-[16/10] w-full overflow-hidden border border-[#D8D0C5] bg-mz-beige/60 lg:col-span-5">
           <Image
-            src={
-              hasShowroomImage
-                ? '/images/showroom/showroom-interior.jpg'
-                : '/images/hero/slide-3.webp'
-            }
+            src="/images/showroom/dragon-mart.jpg"
             alt={t.home.showroomImageAlt}
             fill
+            loading="lazy"
             sizes="(max-width: 1024px) 100vw, 42vw"
-            className="object-cover"
+            className="object-cover object-center"
           />
         </div>
         <div className="text-start lg:col-span-7 lg:ps-4">

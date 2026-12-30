@@ -1,5 +1,3 @@
-import fs from 'node:fs';
-import path from 'node:path';
 import type { Metadata } from 'next';
 import { ShowroomClient } from '@/components/showroom/ShowroomClient';
 import { buildPageMetadata } from '@/lib/seo';
@@ -13,8 +11,5 @@ export const metadata: Metadata = buildPageMetadata({
 });
 
 export default function ShowroomPage() {
-  const hasShowroomImage = fs.existsSync(
-    path.join(process.cwd(), 'public', 'images', 'showroom', 'showroom-interior.jpg'),
-  );
-  return <ShowroomClient hasShowroomImage={hasShowroomImage} />;
+  return <ShowroomClient />;
 }

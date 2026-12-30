@@ -43,9 +43,6 @@ function getExistingCategoryImages(): string[] {
 
 export default function HomePage() {
   const availableImages = getExistingCategoryImages();
-  const hasShowroomImage = fs.existsSync(
-    path.join(process.cwd(), 'public', 'images', 'showroom', 'showroom-interior.jpg'),
-  );
 
   return (
     <>
@@ -55,7 +52,7 @@ export default function HomePage() {
       <SpacesSection />
       <WholesaleRetailSection />
       <InstallationSection />
-      <ShowroomPreview hasShowroomImage={hasShowroomImage} />
+      <ShowroomPreview />
       <ContactCtaSection />
     </>
   );

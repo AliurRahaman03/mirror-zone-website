@@ -121,7 +121,7 @@ export const ar: TranslationDictionary = {
       'اطلع على أنماط المرايا عن قرب وناقش المقاسات المخصصة مع S.M MIKAT في محل رقم FAD06، بالقرب من بوابة FB، سوق التنين 1، دبي.',
     showroomCta: 'زوروا معرضنا',
     showroomDirections: 'الاتجاهات إلى المعرض',
-    showroomImageAlt: 'معرض مرايا عصري فاخر بتدرجات البيج والعاجي',
+    showroomImageAlt: 'مدخل سوق التنين 1 في دبي، الإمارات العربية المتحدة',
     ctaEyebrow: 'ابدأ استفسارك',
     ctaHeading: 'لنبتكر معاً قطعة مميزة.',
     ctaDescription:

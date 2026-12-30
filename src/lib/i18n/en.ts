@@ -121,7 +121,7 @@ export const en: TranslationDictionary = {
       'Explore mirror styles in person and discuss your custom dimensions with S.M MIKAT at Shop No. FAD06, Near FB Gate, Dragon Mart 1, Dubai.',
     showroomCta: 'Visit Our Showroom',
     showroomDirections: 'Get Directions',
-    showroomImageAlt: 'Curated modern-luxury mirror showroom gallery in beige and ivory tones',
+    showroomImageAlt: 'Dragon Mart 1 entrance in Dubai, United Arab Emirates',
     ctaEyebrow: 'START YOUR ENQUIRY',
     ctaHeading: "Let's Create Something Beautiful.",
     ctaDescription:

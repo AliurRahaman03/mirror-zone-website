@@ -52,6 +52,17 @@ export interface TranslationDictionary {
     heroSecondaryCta: string;
     heroMicrocopy: string;
     heroImageAlt: string;
+    heroCarouselLabel: string;
+    heroPrevSlide: string;
+    heroNextSlide: string;
+    heroGoToSlide: string;
+    heroSlideCounterLabel: string;
+    heroSlide1Caption: string;
+    heroSlide1Alt: string;
+    heroSlide2Caption: string;
+    heroSlide2Alt: string;
+    heroSlide3Caption: string;
+    heroSlide3Alt: string;
     catEyebrow: string;
     catHeading: string;
     catDescription: string;

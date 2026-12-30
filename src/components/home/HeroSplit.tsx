@@ -134,29 +134,29 @@ export function HeroSplit() {
 
   return (
     <section className="border-b border-mz-taupe bg-mz-beige">
-      <div className="mx-auto grid max-w-[1440px] grid-cols-1 lg:min-h-[680px] lg:grid-cols-[44fr_56fr]">
-        <div className="flex flex-col justify-center px-5 py-14 text-start sm:px-8 lg:px-14 lg:py-20 xl:px-20">
-          <p className="text-xs font-medium tracking-[0.2em] text-mz-bronze uppercase">
+      <div className="mx-auto grid max-w-[1440px] grid-cols-1 lg:h-[calc(100svh-73px)] lg:min-h-[500px] lg:max-h-[680px] lg:grid-cols-[44fr_56fr]">
+        <div className="flex flex-col justify-center px-5 py-10 text-start sm:px-8 sm:py-12 lg:px-12 lg:py-8 xl:px-16 xl:py-10">
+          <p className="text-[11px] font-medium tracking-[0.2em] text-mz-bronze uppercase">
             {t.home.heroEyebrow}
           </p>
-          <h1 className="mt-4 font-display text-4xl font-medium leading-[1.1] text-mz-navy sm:text-5xl xl:text-[56px]">
+          <h1 className="mt-2.5 font-display text-3xl font-medium leading-[1.08] text-mz-navy sm:text-4xl lg:mt-3 lg:text-[2.6rem] xl:text-[3.15rem]">
             {t.home.heroHeading}
           </h1>
-          <p className="mt-4 font-display text-xl font-normal text-mz-charcoal/90 sm:text-2xl">
+          <p className="mt-2.5 font-display text-lg font-normal text-mz-charcoal/90 sm:text-xl lg:mt-3 xl:text-2xl">
             {t.home.heroSupporting}
           </p>
-          <p className="mt-5 max-w-lg text-sm leading-relaxed text-mz-charcoal/80 sm:text-base">
+          <p className="mt-3 max-w-lg text-sm leading-relaxed text-mz-charcoal/80 lg:mt-3.5 xl:text-[15px]">
             {t.home.heroDescription}
           </p>
-          <div className="mt-8 flex flex-wrap gap-3">
-            <ButtonLink href="/collections" variant="primary" size="lg">
+          <div className="mt-5 flex flex-wrap gap-3 lg:mt-6">
+            <ButtonLink href="/collections" variant="primary" size="md">
               {t.home.heroPrimaryCta}
             </ButtonLink>
-            <ButtonLink href="/quote" variant="secondary" size="lg">
+            <ButtonLink href="/quote" variant="secondary" size="md">
               {t.home.heroSecondaryCta}
             </ButtonLink>
           </div>
-          <p className="mt-8 text-[11px] font-medium tracking-[0.16em] text-mz-charcoal/65 uppercase">
+          <p className="mt-5 text-[11px] font-medium tracking-[0.16em] text-mz-charcoal/65 uppercase lg:mt-6">
             {t.home.heroMicrocopy}
           </p>
         </div>
@@ -177,7 +177,7 @@ export function HeroSplit() {
           }}
           onTouchStart={handleTouchStart}
           onTouchEnd={handleTouchEnd}
-          className="relative min-h-[380px] w-full overflow-hidden border-t border-mz-taupe/70 bg-mz-ivory focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-mz-navy sm:min-h-[480px] lg:min-h-[680px] lg:border-s lg:border-t-0"
+          className="relative h-[360px] w-full overflow-hidden border-t border-mz-taupe/70 bg-mz-ivory focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-mz-navy sm:h-[440px] lg:h-full lg:min-h-0 lg:border-s lg:border-t-0"
         >
           {slides.map((slide, index) => {
             const isActive = index === activeIndex;

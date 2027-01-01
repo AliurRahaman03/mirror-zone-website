@@ -154,15 +154,20 @@ export function HeroSplit() {
           <p className="mt-3 max-w-lg text-sm leading-relaxed text-mz-charcoal/80 lg:mt-3.5 xl:text-[15px]">
             {t.home.heroDescription}
           </p>
-          <div className="mt-5 flex flex-wrap gap-3 lg:mt-6">
-            <ButtonLink href="/collections" variant="primary" size="md">
+          <div className="mt-5 flex flex-wrap gap-3 max-sm:mt-[73px] max-sm:flex-col max-sm:items-start max-sm:gap-2 lg:mt-6">
+            <ButtonLink
+              href="/collections"
+              variant="primary"
+              size="md"
+              className="max-sm:ms-[3px] max-sm:px-[22px]"
+            >
               {t.home.heroPrimaryCta}
             </ButtonLink>
             <ButtonLink
               href="/quote"
               variant="secondary"
               size="md"
-              className="!bg-[#F8F6F1]/75 backdrop-blur-xs hover:!bg-mz-navy lg:!bg-transparent lg:hover:!bg-mz-navy"
+              className="!bg-[#F8F6F1]/75 backdrop-blur-xs hover:!bg-mz-navy max-sm:px-[21.5px] max-sm:py-[11.5px] lg:!bg-transparent lg:hover:!bg-mz-navy"
             >
               {t.home.heroSecondaryCta}
             </ButtonLink>

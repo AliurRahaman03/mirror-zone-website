@@ -49,7 +49,7 @@ export async function POST(request: NextRequest) {
         code: 'BACKEND_NOT_CONFIGURED',
         message:
           process.env.NODE_ENV === 'production'
-            ? 'Enquiry service is temporarily unavailable. Please contact Mirror Zone on WhatsApp.'
+            ? 'Enquiry service is temporarily unavailable. Please contact Emiraflect on WhatsApp.'
             : 'Enquiry backend is not configured. Set NEXT_PUBLIC_SUPABASE_URL and SUPABASE_SERVICE_ROLE_KEY.',
       },
       503,
@@ -418,7 +418,7 @@ export async function POST(request: NextRequest) {
     ok: true,
     enquiryReference: created.enquiry_reference as string,
     attachmentUploaded,
-    message: 'Your enquiry has been received by Mirror Zone.',
+    message: 'Your enquiry has been received by Emiraflect.',
   };
 
   return NextResponse.json(responseBody, { status: 201 });

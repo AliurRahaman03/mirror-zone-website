@@ -1,7 +1,7 @@
 @import "tailwindcss";
 
 @theme inline {
-  /* Mirror Zone Primary Brand Design Tokens (MASTER_PROMPT Section 3) */
+  /* Emiraflect Primary Brand Design Tokens (MASTER_PROMPT Section 3) */
   --color-mz-navy: #172b42;
   --color-mz-navy-hover: #243d59;
   --color-mz-beige: #e9dfd0;

@@ -1,5 +1,5 @@
 -- ============================================================================
--- Mirror Zone — Idempotent M0–M3 Product Catalogue Seed
+-- Emiraflect — Idempotent M0–M3 Product Catalogue Seed
 -- Source: docs/MASTER_PROMPT.md Section 9.
 -- Note: supplier measurement units are unspecified, so available_sizes_unit
 -- remains NULL until confirmed by the business.

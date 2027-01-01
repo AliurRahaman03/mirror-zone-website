@@ -12,9 +12,9 @@ import { WholesaleRetailSection } from '@/components/home/WholesaleRetailSection
 import { buildPageMetadata } from '@/lib/seo';
 
 export const metadata: Metadata = buildPageMetadata({
-  title: 'Mirror Zone — Custom-Made Mirrors in Dubai | Dragon Mart 1',
+  title: 'Emiraflect — Custom-Made Mirrors in Dubai | Dragon Mart 1',
   description:
-    'Explore bespoke decorative, wavy, round, backlit LED, bathroom, salon, and commercial wall mirrors crafted to your dimensions at Mirror Zone, Dragon Mart 1, Dubai.',
+    'Explore bespoke decorative, wavy, round, backlit LED, bathroom, salon, and commercial wall mirrors crafted to your dimensions at Emiraflect, Dragon Mart 1, Dubai.',
   path: '/',
   keywords: [
     'Custom Mirrors Dubai',

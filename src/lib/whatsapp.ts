@@ -19,7 +19,7 @@ export interface WhatsAppEnquiryContext {
  * Never includes pricing and never triggers automatically without user action.
  */
 export function buildWhatsAppUrl(context: WhatsAppEnquiryContext = {}): string {
-  const lines: string[] = ['Hello Mirror Zone, I would like to request a quotation.'];
+  const lines: string[] = ['Hello Emiraflect, I would like to request a quotation.'];
 
   if (context.enquiryReference) {
     lines.push(`Reference: ${sanitizeText(context.enquiryReference, 40)}`);

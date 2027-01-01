@@ -38,10 +38,10 @@ export function SiteFooter() {
                 className="inline-flex h-7 w-7 items-center justify-center border border-mz-bronze text-[11px] font-medium tracking-widest text-mz-ivory"
                 aria-hidden="true"
               >
-                MZ
+                EF
               </span>
               <span className="font-display text-2xl font-medium tracking-[0.06em] text-mz-white">
-                {BUSINESS_INFO.name}
+                {t.nav.brandName}
               </span>
             </div>
             <p className="mt-4 max-w-xs text-sm leading-relaxed text-mz-ivory/75">

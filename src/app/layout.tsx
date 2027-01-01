@@ -42,11 +42,11 @@ const notoSansArabic = Noto_Sans_Arabic({
 export const metadata: Metadata = {
   metadataBase: new URL(getSiteUrl()),
   title: {
-    default: 'Mirror Zone — Custom-Made Mirrors in Dubai | Dragon Mart 1',
+    default: 'Emiraflect — Custom-Made Mirrors in Dubai | Dragon Mart 1',
     template: '%s',
   },
   description:
-    'Custom-made decorative, LED, backlit, wavy, round, bathroom, salon, and commercial mirrors in Dubai. Visit Mirror Zone, Shop No. FAD06, Dragon Mart 1, Near FB Gate.',
+    'Custom-made decorative, LED, backlit, wavy, round, bathroom, salon, and commercial mirrors in Dubai. Visit Emiraflect, Shop No. FAD06, Dragon Mart 1, Near FB Gate.',
   keywords: [
     'Custom Mirrors Dubai',
     'Custom Made Mirrors UAE',

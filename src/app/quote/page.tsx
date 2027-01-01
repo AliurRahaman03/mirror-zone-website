@@ -4,7 +4,7 @@ import { QuoteFormClient } from '@/components/quote/QuoteFormClient';
 import { buildPageMetadata } from '@/lib/seo';
 
 export const metadata: Metadata = buildPageMetadata({
-  title: 'Request a Custom Mirror Quote — Mirror Zone Dubai',
+  title: 'Request a Custom Mirror Quote — Emiraflect Dubai',
   description:
     'Share your custom mirror width, height, and measurement unit (cm, mm, or in), preferred finish, installation needs, and optional reference photo for a tailored quotation.',
   path: '/quote',

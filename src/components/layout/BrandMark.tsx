@@ -1,4 +1,10 @@
+'use client';
+
+import { useLanguage } from '@/lib/i18n/LanguageContext';
+
 export function BrandMark({ className = '' }: { className?: string }) {
+  const { t } = useLanguage();
+
   return (
     <span
       className={`inline-flex shrink-0 items-center gap-1.5 text-[#F8F6F1] sm:gap-2.5 ${className}`.trim()}
@@ -33,11 +39,11 @@ export function BrandMark({ className = '' }: { className?: string }) {
           letterSpacing="0.8"
           style={{ fontFamily: 'var(--font-cormorant-garamond), Georgia, serif' }}
         >
-          MZ
+          EF
         </text>
       </svg>
       <span className="font-display text-lg font-medium tracking-[0.04em] text-[#F8F6F1] whitespace-nowrap sm:text-[22px] sm:tracking-[0.06em]">
-        Mirror Zone
+        {t.nav.brandName}
       </span>
     </span>
   );

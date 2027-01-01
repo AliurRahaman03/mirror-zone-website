@@ -4,9 +4,9 @@ import { CollectionsClient } from '@/components/collections/CollectionsClient';
 import { buildPageMetadata } from '@/lib/seo';
 
 export const metadata: Metadata = buildPageMetadata({
-  title: 'Mirror Collections — Round, LED, Wavy & Framed | Mirror Zone Dubai',
+  title: 'Mirror Collections — Round, LED, Wavy & Framed | Emiraflect Dubai',
   description:
-    'Browse Mirror Zone collections in Dubai: LED backlit, square, round, oval, rectangular, and arched mirrors available in standard or custom sizes for quotation.',
+    'Browse Emiraflect collections in Dubai: LED backlit, square, round, oval, rectangular, and arched mirrors available in standard or custom sizes for quotation.',
   path: '/collections',
   keywords: [
     'Round Mirrors Dubai',

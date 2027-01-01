@@ -16,6 +16,7 @@ export interface TranslationDictionary {
     closeFilters: string;
   };
   nav: {
+    brandName: string;
     home: string;
     collections: string;
     quote: string;

@@ -1,5 +1,5 @@
 -- ============================================================================
--- Mirror Zone — Initial Supabase PostgreSQL Schema
+-- Emiraflect — Initial Supabase PostgreSQL Schema
 -- Quotation-driven business website (zero e-commerce or fee columns).
 -- ============================================================================
 

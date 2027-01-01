@@ -1,12 +1,12 @@
 import crypto from 'node:crypto';
 
 /**
- * Generates a unique human-readable enquiry reference: EF-YYYYMMDD-XXXXXX
+ * Generates a unique human-readable enquiry reference: ME-YYYYMMDD-XXXXXX
  */
 export function generateEnquiryReference(now: Date = new Date()): string {
   const yyyy = now.getUTCFullYear();
   const mm = String(now.getUTCMonth() + 1).padStart(2, '0');
   const dd = String(now.getUTCDate()).padStart(2, '0');
   const suffix = crypto.randomBytes(3).toString('hex').toUpperCase();
-  return `EF-${yyyy}${mm}${dd}-${suffix}`;
+  return `ME-${yyyy}${mm}${dd}-${suffix}`;
 }

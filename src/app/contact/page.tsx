@@ -4,12 +4,12 @@ import { ContactClient } from '@/components/contact/ContactClient';
 import { buildPageMetadata } from '@/lib/seo';
 
 export const metadata: Metadata = buildPageMetadata({
-  title: 'Contact Emiraflect — Dragon Mart 1, Dubai | +971 52 847 8251',
+  title: 'Contact Mirror Emirates — Dragon Mart 1, Dubai | +971 52 847 8251',
   description:
-    'Contact S.M MIKAT at Emiraflect (+971 52 847 8251), Shop No. FAD06, Dragon Mart 1, Near FB Gate, Dubai, UAE for custom mirror quotations, wholesale, or installation enquiries.',
+    'Contact S.M MIKAT at Mirror Emirates (+971 52 847 8251), Shop No. FAD06, Dragon Mart 1, Near FB Gate, Dubai, UAE for custom mirror quotations, wholesale, or installation enquiries.',
   path: '/contact',
   keywords: [
-    'Emiraflect Contact',
+    'Mirror Emirates Contact',
     'Mirror Shop Dragon Mart',
     'Wholesale Mirrors Dubai',
     'Mirror Installation Dubai',

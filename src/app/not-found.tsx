@@ -4,7 +4,7 @@ export default function NotFound() {
   return (
     <section className="mx-auto flex max-w-2xl flex-col items-center justify-center px-4 py-24 text-center sm:px-6">
       <p className="text-xs font-medium tracking-[0.2em] text-mz-bronze uppercase">
-        404 · Emiraflect
+        404 · Mirror Emirates
       </p>
       <h1 className="mt-4 font-display text-4xl font-medium text-mz-navy sm:text-5xl">
         Page Not Found

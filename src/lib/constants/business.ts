@@ -1,10 +1,10 @@
 /**
- * Single source of truth for verified Emiraflect business details.
+ * Single source of truth for verified Mirror Emirates business details.
  * Source: docs/MASTER_PROMPT.md Section 2 & Section 17.
  * Do not add unverified hours, coordinates, ratings, reviews, or claims.
  */
 export const BUSINESS_INFO = {
-  name: 'Emiraflect',
+  name: 'Mirror Emirates',
   contactPerson: 'S.M MIKAT',
   phoneDisplay: '+971 52 847 8251',
   phoneHref: 'tel:+971528478251',

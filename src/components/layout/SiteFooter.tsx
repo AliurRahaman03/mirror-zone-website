@@ -38,7 +38,7 @@ export function SiteFooter() {
                 className="inline-flex h-7 w-7 items-center justify-center border border-mz-bronze text-[11px] font-medium tracking-widest text-mz-ivory"
                 aria-hidden="true"
               >
-                EF
+                ME
               </span>
               <span className="font-display text-2xl font-medium tracking-[0.06em] text-mz-white">
                 {t.nav.brandName}

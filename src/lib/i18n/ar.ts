@@ -2,9 +2,9 @@ import type { TranslationDictionary } from '@/lib/i18n/types';
 
 export const ar: TranslationDictionary = {
   meta: {
-    siteTitle: 'إيميرافلكت — مرايا مصنوعة حسب الطلب في دبي',
+    siteTitle: 'مرآة الإمارات — مرايا مصنوعة حسب الطلب في دبي',
     siteDescription:
-      'اكتشف مرايا إيميرافلكت المصنوعة حسب الطلب للمنازل والحمامات والصالونات والمساحات التجارية في سوق التنين 1، محل رقم FAD06، بالقرب من بوابة FB، دبي.',
+      'اكتشف تصاميم مرآة الإمارات المصنوعة حسب الطلب للمنازل والحمامات والصالونات والمساحات التجارية في سوق التنين 1، محل رقم FAD06، بالقرب من بوابة FB، دبي.',
   },
   a11y: {
     skipToContent: 'الانتقال إلى المحتوى الرئيسي',
@@ -19,7 +19,7 @@ export const ar: TranslationDictionary = {
     closeFilters: 'إغلاق الفلاتر',
   },
   nav: {
-    brandName: 'إيميرافلكت',
+    brandName: 'مرآة الإمارات',
     home: 'الرئيسية',
     collections: 'المجموعات',
     quote: 'عرض مخصص',
@@ -42,7 +42,7 @@ export const ar: TranslationDictionary = {
     phoneLabel: 'الهاتف / واتساب',
     shopLabel: 'رقم المحل',
     whatsappLink: 'استفسر عبر واتساب',
-    copyright: '© 2026 إيميرافلكت. جميع الحقوق محفوظة.',
+    copyright: '© 2026 مرآة الإمارات. جميع الحقوق محفوظة.',
     catWavy: 'مرايا متموجة',
     catRound: 'مرايا دائرية',
     catBacklit: 'مرايا مضيئة خلفياً',
@@ -103,7 +103,7 @@ export const ar: TranslationDictionary = {
     wholesaleEyebrow: 'الجملة والتجزئة',
     wholesaleHeading: 'طلبات الجملة والتجزئة',
     wholesaleDescription:
-      'ترحب إيميرافلكت بطلبات الأفراد وكذلك استفسارات المشاريع والجملة. شاركنا تفاصيل مشروعك لإعداد عرض مخصص.',
+      'ترحب مرآة الإمارات بطلبات الأفراد وكذلك استفسارات المشاريع والجملة. شاركنا تفاصيل مشروعك لإعداد عرض مخصص.',
     wholesaleCta: 'ناقش مشروعك معنا',
     audienceIndividual: 'العملاء الأفراد',
     audienceResidential: 'المشاريع السكنية',
@@ -117,7 +117,7 @@ export const ar: TranslationDictionary = {
       'تخطط لتركيب مرآة في المنزل أو الحمام أو الصالون أو مساحة تجارية؟ تواصل مع فريقنا لمناقشة المقاسات ومتطلبات التركيب.',
     installCta: 'استفسر عن التركيب',
     showroomEyebrow: 'سوق التنين 1 · دبي',
-    showroomHeading: 'زوروا إيميرافلكت في سوق التنين 1',
+    showroomHeading: 'زوروا مرآة الإمارات في سوق التنين 1',
     showroomDescription:
       'اطلع على أنماط المرايا عن قرب وناقش المقاسات المخصصة مع S.M MIKAT في محل رقم FAD06، بالقرب من بوابة FB، سوق التنين 1، دبي.',
     showroomCta: 'زوروا معرضنا',
@@ -131,7 +131,7 @@ export const ar: TranslationDictionary = {
     ctaQuote: 'اطلب عرضاً مخصصاً',
   },
   collections: {
-    eyebrow: 'كتالوج إيميرافلكت',
+    eyebrow: 'كتالوج مرآة الإمارات',
     heading: 'استكشف مجموعات المرايا',
     description:
       'تصفح المجموعات القياسية المتاحة أدناه. يمكن طلب كل مرآة بمقاساتك وتشطيباتك والكمية التي تناسبك.',
@@ -172,7 +172,7 @@ export const ar: TranslationDictionary = {
     unspecifiedColour: 'غير محدد',
     viewDetails: 'عرض التفاصيل',
     customiseCta: 'خصّص هذه المرآة',
-    photoPlaceholder: 'صورة كتالوج إيميرافلكت قيد الإضافة',
+    photoPlaceholder: 'صورة كتالوج مرآة الإمارات قيد الإضافة',
     unitPendingNote: 'يتم تأكيد وحدة القياس عند الاستفسار',
     colourBlack: 'أسود',
     colourWhite: 'أبيض',
@@ -226,7 +226,7 @@ export const ar: TranslationDictionary = {
     confirmationEyebrow: 'تم استلام الطلب',
     confirmationHeading: 'شكراً لك — تم تأكيد استلام طلبك',
     confirmationBody:
-      'تم حفظ استفسارك لدى فريق إيميرافلكت وسيتواصل معك الفريق لمناقشة تفاصيل طلبك.',
+      'تم حفظ استفسارك لدى فريق مرآة الإمارات وسيتواصل معك الفريق لمناقشة تفاصيل طلبك.',
     confirmationRefLabel: 'الرقم المرجعي للطلب',
     confirmationAttachmentOk: 'تم رفع الصورة المرجعية بأمان.',
     confirmationNewEnquiry: 'إرسال طلب جديد',
@@ -238,7 +238,7 @@ export const ar: TranslationDictionary = {
   },
   showroom: {
     eyebrow: 'سوق التنين 1 · دبي، الإمارات',
-    heading: 'زوروا إيميرافلكت في دبي.',
+    heading: 'زوروا مرآة الإمارات في دبي.',
     description:
       'استكشف المرايا الديكورية ومرايا LED والحمامات والصالونات والمشاريع التجارية عن قرب في موقعنا بسوق التنين 1.',
     infoTitle: 'معلومات المعرض',
@@ -254,14 +254,14 @@ export const ar: TranslationDictionary = {
     mapCardNote:
       'يقع المعرض في سوق التنين 1، بالقرب من بوابة FB، دبي، الإمارات العربية المتحدة. تواصل معنا قبل الزيارة لاستعراض التصاميم ومناقشة المقاسات المخصصة مباشرة مع فريقنا.',
     mapCardLink: 'البحث عن سوق التنين 1 بوابة FB على خرائط Google',
-    mapTitle: 'إيميرافلكت — خريطة سوق التنين 1، دبي',
+    mapTitle: 'مرآة الإمارات — خريطة سوق التنين 1، دبي',
     getDirectionsCta: 'الحصول على الاتجاهات',
     openMapCta: 'افتح في خرائط Google',
     visitNote: 'يرجى الاتصال أو المراسلة عبر واتساب قبل الزيارة للتنسيق مع S.M MIKAT.',
   },
   contact: {
     eyebrow: 'تواصل معنا',
-    heading: 'تواصل مع إيميرافلكت',
+    heading: 'تواصل مع مرآة الإمارات',
     description:
       'تواصل معنا لطلبات المرايا المخصصة واستفسارات المنتجات وطلبات الجملة ومناقشة التركيب أو الاتجاهات إلى المعرض.',
     detailsTitle: 'بيانات التواصل المباشر',
@@ -269,14 +269,14 @@ export const ar: TranslationDictionary = {
     formDescription: 'املأ النموذج أدناه وسيرد عليك فريقنا مباشرة.',
     enquiryTypeLabel: 'نوع الاستفسار',
     messageLabel: 'الرسالة',
-    messagePlaceholder: 'أخبرنا كيف يمكن لفريق إيميرافلكت مساعدتك...',
+    messagePlaceholder: 'أخبرنا كيف يمكن لفريق مرآة الإمارات مساعدتك...',
     submitCta: 'إرسال الرسالة',
     submittingCta: 'جارٍ الإرسال...',
     callCta: 'اتصل على',
     whatsappCta: 'راسلنا عبر واتساب',
     directionsCta: 'الاتجاهات إلى المعرض',
     confirmationHeading: 'تم استلام رسالتك',
-    confirmationBody: 'شكراً لتواصلك مع إيميرافلكت. تم حفظ استفسارك بأمان.',
+    confirmationBody: 'شكراً لتواصلك مع مرآة الإمارات. تم حفظ استفسارك بأمان.',
     confirmationRefLabel: 'الرقم المرجعي للاستفسار',
     confirmationNewMessage: 'إرسال رسالة أخرى',
   },
@@ -307,6 +307,6 @@ export const ar: TranslationDictionary = {
     errorBannerTitle: 'يرجى مراجعة البيانات',
     errorBannerText: 'يجب أن يكون العرض والارتفاع أرقاماً موجبة عند طلب مقاس مخصص.',
     infoBannerTitle: 'استفسار مبني على عرض مخصص',
-    infoBannerText: 'يجهز فريق إيميرافلكت عروضاً مخصصة مباشرة بناءً على مقاساتك ومتطلباتك.',
+    infoBannerText: 'يجهز فريق مرآة الإمارات عروضاً مخصصة مباشرة بناءً على مقاساتك ومتطلباتك.',
   },
 };

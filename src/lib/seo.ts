@@ -62,7 +62,7 @@ export function buildPageMetadata({
       images: [
         {
           url: `${baseUrl}/images/hero/slide-1.webp`,
-          alt: 'Emiraflect — Custom-made mirrors in Dragon Mart 1, Dubai',
+          alt: 'Mirror Emirates — Custom-made mirrors in Dragon Mart 1, Dubai',
         },
       ],
     },
@@ -76,7 +76,7 @@ export function buildPageMetadata({
 }
 
 /**
- * Builds schema.org LocalBusiness JSON-LD using VERIFIED Emiraflect information ONLY.
+ * Builds schema.org LocalBusiness JSON-LD using VERIFIED Mirror Emirates information ONLY.
  * Strictly omits unverified opening hours, ratings, reviews, coordinates, or priceRange.
  */
 export function buildLocalBusinessJsonLd() {

@@ -5,8 +5,8 @@ import { BUSINESS_INFO } from '@/lib/constants/business';
 
 describe('sanitize helpers', () => {
   it('strips control characters and collapses excessive whitespace', () => {
-    expect(sanitizeText('  Emiraflect\u0000\u0007   Dubai\n\tUAE  ', 100)).toBe(
-      'Emiraflect Dubai UAE',
+    expect(sanitizeText('  Mirror\u0000\u0007   Emirates\n\tDubai  ', 100)).toBe(
+      'Mirror Emirates Dubai',
     );
   });
 
@@ -21,8 +21,8 @@ describe('sanitize helpers', () => {
 });
 
 describe('BUSINESS_INFO verified constants', () => {
-  it('contains only verified Emiraflect contact details', () => {
-    expect(BUSINESS_INFO.name).toBe('Emiraflect');
+  it('contains only verified Mirror Emirates contact details', () => {
+    expect(BUSINESS_INFO.name).toBe('Mirror Emirates');
     expect(BUSINESS_INFO.contactPerson).toBe('S.M MIKAT');
     expect(BUSINESS_INFO.phoneDisplay).toBe('+971 52 847 8251');
     expect(BUSINESS_INFO.phoneHref).toBe('tel:+971528478251');
@@ -70,7 +70,7 @@ describe('buildWhatsAppUrl', () => {
   it('builds a default general enquiry message when no details are passed', () => {
     const url = buildWhatsAppUrl({});
     const decoded = decodeURIComponent(url.split('?text=')[1] ?? '');
-    expect(decoded).toContain('Emiraflect');
+    expect(decoded).toContain('Mirror Emirates');
     expect(decoded).not.toMatch(/\b(price|cost|aed|usd|estimate)\b|\$/i);
   });
 });

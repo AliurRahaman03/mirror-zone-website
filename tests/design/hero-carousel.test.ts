@@ -116,10 +116,10 @@ describe('HeroSplit 3-slide architectural carousel', () => {
 
     expect(brandMark).toContain('#A58C70');
     expect(brandMark).toContain('#F8F6F1');
-    expect(brandMark).toContain('EF');
+    expect(brandMark).toContain('ME');
     expect(brandMark).toContain('t.nav.brandName');
-    expect(en.nav.brandName).toBe('Emiraflect');
-    expect(ar.nav.brandName).toBe('إيميرافلكت');
+    expect(en.nav.brandName).toBe('Mirror Emirates');
+    expect(ar.nav.brandName).toBe('مرآة الإمارات');
 
     expect(drawer).toContain('bg-[#172B42]/98 backdrop-blur-lg');
     expect(drawer).toContain('tel:+971528478251');

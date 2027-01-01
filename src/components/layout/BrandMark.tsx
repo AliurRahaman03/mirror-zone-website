@@ -39,7 +39,7 @@ export function BrandMark({ className = '' }: { className?: string }) {
           letterSpacing="0.8"
           style={{ fontFamily: 'var(--font-cormorant-garamond), Georgia, serif' }}
         >
-          EF
+          ME
         </text>
       </svg>
       <span className="font-display text-lg font-medium tracking-[0.04em] text-[#F8F6F1] whitespace-nowrap sm:text-[22px] sm:tracking-[0.06em]">

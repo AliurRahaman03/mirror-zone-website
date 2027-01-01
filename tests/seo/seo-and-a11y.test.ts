@@ -32,12 +32,12 @@ describe('SEO metadata, sitemap, robots, and verified-only JSON-LD', () => {
   });
 
   it('builds verified-only LocalBusiness JSON-LD with zero pricing, hours, ratings, reviews, or coordinates', () => {
-    process.env.NEXT_PUBLIC_SITE_URL = 'https://emiraflect.example';
+    process.env.NEXT_PUBLIC_SITE_URL = 'https://mirroremirates.example';
     const jsonLd = buildLocalBusinessJsonLd();
 
     expect(jsonLd['@context']).toBe('https://schema.org');
     expect(jsonLd['@type']).toBe('HomeGoodsStore');
-    expect(jsonLd.name).toBe('Emiraflect');
+    expect(jsonLd.name).toBe('Mirror Emirates');
     expect(jsonLd.telephone).toBe('+971528478251');
     expect(jsonLd.address.streetAddress).toContain('FAD06');
     expect(jsonLd.address.streetAddress).toContain('Dragon Mart 1');
@@ -57,16 +57,16 @@ describe('SEO metadata, sitemap, robots, and verified-only JSON-LD', () => {
   });
 
   it('builds unique canonical URLs and Open Graph tags per page', () => {
-    process.env.NEXT_PUBLIC_SITE_URL = 'https://emiraflect.example';
+    process.env.NEXT_PUBLIC_SITE_URL = 'https://mirroremirates.example';
     const meta = buildPageMetadata({
-      title: 'Custom Quote — Emiraflect',
+      title: 'Custom Quote — Mirror Emirates',
       description: 'Request custom mirror dimensions in Dubai.',
       path: '/quote',
     });
 
-    expect(meta.alternates?.canonical).toBe('https://emiraflect.example/quote');
-    expect(meta.openGraph?.url).toBe('https://emiraflect.example/quote');
-    expect(meta.openGraph?.siteName).toBe('Emiraflect');
+    expect(meta.alternates?.canonical).toBe('https://mirroremirates.example/quote');
+    expect(meta.openGraph?.url).toBe('https://mirroremirates.example/quote');
+    expect(meta.openGraph?.siteName).toBe('Mirror Emirates');
   });
 
   it('sitemap includes only the 5 public routes (never /api or /admin)', () => {
@@ -90,7 +90,7 @@ describe('SEO metadata, sitemap, robots, and verified-only JSON-LD', () => {
   });
 });
 
-describe('WCAG AA contrast checks for primary Emiraflect colour pairings', () => {
+describe('WCAG AA contrast checks for primary Mirror Emirates colour pairings', () => {
   it('meets >= 4.5:1 contrast for primary text, headings, and buttons', () => {
     expect(contrastRatio('#292724', '#F8F6F1')).toBeGreaterThanOrEqual(4.5); // Charcoal on Soft Ivory
     expect(contrastRatio('#172B42', '#F8F6F1')).toBeGreaterThanOrEqual(4.5); // Deep Navy on Soft Ivory

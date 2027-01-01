@@ -48,7 +48,7 @@ describe('design system logical CSS & business compliance', () => {
     }
   });
 
-  it('uses exact Emiraflect brand hex tokens in globals.css and Noto Sans Arabic font in layout.tsx', () => {
+  it('uses exact Mirror Emirates brand hex tokens in globals.css and Noto Sans Arabic font in layout.tsx', () => {
     const css = fs.readFileSync(path.join(ROOT, 'src/app/globals.css'), 'utf8').toLowerCase();
     for (const token of [
       '#172b42',

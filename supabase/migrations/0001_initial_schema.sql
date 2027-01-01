@@ -1,5 +1,5 @@
 -- ============================================================================
--- Emiraflect — Initial Supabase PostgreSQL Schema
+-- Mirror Emirates — Initial Supabase PostgreSQL Schema
 -- Quotation-driven business website (zero e-commerce or fee columns).
 -- ============================================================================
 

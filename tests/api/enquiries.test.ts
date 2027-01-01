@@ -91,7 +91,7 @@ describe('POST /api/enquiries', () => {
         fullName: 'Nadia Omar',
         mobile: '+971551234567',
         enquiryType: 'Other',
-        message: 'Hello Emiraflect',
+        message: 'Hello Mirror Emirates',
       }),
     });
 
@@ -167,7 +167,7 @@ describe('POST /api/enquiries', () => {
     expect(res.status).toBe(201);
     expect(body.ok).toBe(true);
     expect(body.attachmentUploaded).toBe(false);
-    expect(body.enquiryReference).toMatch(/^EF-\d{8}-[A-F0-9]{6}$/);
+    expect(body.enquiryReference).toMatch(/^ME-\d{8}-[A-F0-9]{6}$/);
 
     const inserted = mockInsertEnquiry.mock.calls[0]?.[0] as Record<string, unknown>;
     expect(inserted.product_name_snapshot).toBe('Square Mirror Collection');

@@ -1,5 +1,5 @@
 -- ============================================================================
--- Emiraflect — Migration 0002: Constrained Anonymous INSERT RLS & Hardening
+-- Mirror Emirates — Migration 0002: Constrained Anonymous INSERT RLS & Hardening
 -- Aligns strictly with Section 15 security rules:
 --   - Public SELECT on active products only (excluding supplier_reference)
 --   - Anonymous INSERT allowed on enquiries & enquiry_attachments (constrained)

@@ -2,9 +2,9 @@ import type { TranslationDictionary } from '@/lib/i18n/types';
 
 export const en: TranslationDictionary = {
   meta: {
-    siteTitle: 'Emiraflect — Custom-Made Mirrors in Dubai',
+    siteTitle: 'Mirror Emirates — Custom-Made Mirrors in Dubai',
     siteDescription:
-      'Discover custom-made decorative, LED, bathroom, salon, and wall mirrors from Emiraflect at Shop No. FAD06, Dragon Mart 1, Near FB Gate, Dubai, UAE.',
+      'Discover custom-made decorative, LED, bathroom, salon, and wall mirrors from Mirror Emirates at Shop No. FAD06, Dragon Mart 1, Near FB Gate, Dubai, UAE.',
   },
   a11y: {
     skipToContent: 'Skip to main content',
@@ -19,7 +19,7 @@ export const en: TranslationDictionary = {
     closeFilters: 'Close filters',
   },
   nav: {
-    brandName: 'Emiraflect',
+    brandName: 'Mirror Emirates',
     home: 'Home',
     collections: 'Collections',
     quote: 'Custom Quote',
@@ -42,7 +42,7 @@ export const en: TranslationDictionary = {
     phoneLabel: 'Mobile / WhatsApp',
     shopLabel: 'Shop No.',
     whatsappLink: 'Enquire on WhatsApp',
-    copyright: '© 2026 Emiraflect. All rights reserved.',
+    copyright: '© 2026 Mirror Emirates. All rights reserved.',
     catWavy: 'Wavy Mirrors',
     catRound: 'Round Mirrors',
     catBacklit: 'Backlit Mirrors',
@@ -103,7 +103,7 @@ export const en: TranslationDictionary = {
     wholesaleEyebrow: 'TRADE & RETAIL',
     wholesaleHeading: 'Wholesale and Retail Enquiries',
     wholesaleDescription:
-      'Emiraflect welcomes both individual retail buyers and project-based wholesale enquiries. Share your project requirements for a tailored quotation.',
+      'Mirror Emirates welcomes both individual retail buyers and project-based wholesale enquiries. Share your project requirements for a tailored quotation.',
     wholesaleCta: 'Discuss Your Project',
     audienceIndividual: 'Individual Customers',
     audienceResidential: 'Residential Projects',
@@ -117,7 +117,7 @@ export const en: TranslationDictionary = {
       'Planning a wall, bathroom, salon, or commercial mirror installation? Contact our team to discuss your mirror dimensions and installation requirements.',
     installCta: 'Enquire About Installation',
     showroomEyebrow: 'DRAGON MART 1 · DUBAI',
-    showroomHeading: 'Visit Emiraflect at Dragon Mart 1',
+    showroomHeading: 'Visit Mirror Emirates at Dragon Mart 1',
     showroomDescription:
       'Explore mirror styles in person and discuss your custom dimensions with S.M MIKAT at Shop No. FAD06, Near FB Gate, Dragon Mart 1, Dubai.',
     showroomCta: 'Visit Our Showroom',
@@ -131,7 +131,7 @@ export const en: TranslationDictionary = {
     ctaQuote: 'Request a Custom Quote',
   },
   collections: {
-    eyebrow: 'EMIRAFLECT CATALOGUE',
+    eyebrow: 'MIRROR EMIRATES CATALOGUE',
     heading: 'Explore Our Mirror Collections',
     description:
       'Browse available standard collections below. Every mirror enquiry can be customised to your preferred dimensions, finish, and quantity.',
@@ -172,7 +172,7 @@ export const en: TranslationDictionary = {
     unspecifiedColour: 'Not specified',
     viewDetails: 'View Details',
     customiseCta: 'Customise This Mirror',
-    photoPlaceholder: 'Emiraflect Catalogue Photo Pending',
+    photoPlaceholder: 'Mirror Emirates Catalogue Photo Pending',
     unitPendingNote: 'Units confirmed upon enquiry',
     colourBlack: 'Black',
     colourWhite: 'White',
@@ -226,7 +226,7 @@ export const en: TranslationDictionary = {
     confirmationEyebrow: 'ENQUIRY CONFIRMED',
     confirmationHeading: 'Thank You — Your Quotation Request Is Received',
     confirmationBody:
-      'Our team at Emiraflect has saved your enquiry and can follow up to discuss your requirements.',
+      'Our team at Mirror Emirates has saved your enquiry and can follow up to discuss your requirements.',
     confirmationRefLabel: 'Enquiry Reference',
     confirmationAttachmentOk: 'Your reference image was uploaded securely.',
     confirmationNewEnquiry: 'Submit Another Enquiry',
@@ -238,7 +238,7 @@ export const en: TranslationDictionary = {
   },
   showroom: {
     eyebrow: 'DRAGON MART 1 · DUBAI, UAE',
-    heading: 'Visit Emiraflect in Dubai.',
+    heading: 'Visit Mirror Emirates in Dubai.',
     description:
       'Explore custom-made decorative, LED, bathroom, salon, and commercial mirror options in person at our Dragon Mart 1 location.',
     infoTitle: 'Showroom Information',
@@ -254,14 +254,14 @@ export const en: TranslationDictionary = {
     mapCardNote:
       'Located in Dragon Mart 1, Near FB Gate, Dubai, United Arab Emirates. Reach out before visiting to explore mirror finishes and bespoke sizing options directly with our team.',
     mapCardLink: 'Search Dragon Mart 1, FB Gate on Google Maps',
-    mapTitle: 'Emiraflect — Dragon Mart 1, Dubai Map',
+    mapTitle: 'Mirror Emirates — Dragon Mart 1, Dubai Map',
     getDirectionsCta: 'Get Directions',
     openMapCta: 'Open in Google Maps',
     visitNote: 'Please call or message on WhatsApp before visiting to confirm availability with S.M MIKAT.',
   },
   contact: {
     eyebrow: 'GET IN TOUCH',
-    heading: 'Contact Emiraflect',
+    heading: 'Contact Mirror Emirates',
     description:
       'Reach out for custom mirror quotations, product enquiries, wholesale requests, installation discussions, or showroom directions.',
     detailsTitle: 'Direct Contact Details',
@@ -269,14 +269,14 @@ export const en: TranslationDictionary = {
     formDescription: 'Complete the form below and our team will respond directly.',
     enquiryTypeLabel: 'Enquiry Type',
     messageLabel: 'Message',
-    messagePlaceholder: 'Tell us how Emiraflect can help with your mirror requirement...',
+    messagePlaceholder: 'Tell us how Mirror Emirates can help with your mirror requirement...',
     submitCta: 'Send Message',
     submittingCta: 'Sending Message...',
     callCta: 'Call',
     whatsappCta: 'Message on WhatsApp',
     directionsCta: 'Directions to Showroom',
     confirmationHeading: 'Message Received',
-    confirmationBody: 'Thank you for contacting Emiraflect. Your enquiry has been saved securely.',
+    confirmationBody: 'Thank you for contacting Mirror Emirates. Your enquiry has been saved securely.',
     confirmationRefLabel: 'Enquiry Reference',
     confirmationNewMessage: 'Send Another Message',
   },
@@ -307,6 +307,6 @@ export const en: TranslationDictionary = {
     errorBannerTitle: 'Please check your entries',
     errorBannerText: 'Width and height must be positive numbers when requesting a custom size.',
     infoBannerTitle: 'Quotation-driven enquiry',
-    infoBannerText: 'Emiraflect prepares custom quotations directly based on your dimensions and requirements.',
+    infoBannerText: 'Mirror Emirates prepares custom quotations directly based on your dimensions and requirements.',
   },
 };
